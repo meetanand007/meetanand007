@@ -1,16 +1,146 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**meetanand007/meetanand007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Meet Anand 👋
 
-Here are some ideas to get you started:
+**Full-Stack Developer · AI/ML Enthusiast**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+B.E. Computer Science · BMS College of Engineering · Class of 2029
+
+I enjoy turning ideas into useful software—planning the solution, shaping the architecture, building interfaces and data workflows, experimenting with AI/ML, and testing and presenting what I build.
+
+[![GitHub](https://img.shields.io/badge/GitHub-meetanand007-181717?style=flat&logo=github)](https://github.com/meetanand007)
+[![Opesora](https://img.shields.io/badge/Live_Project-Opesora-6b7280?style=flat&logo=vercel)](https://opesora.vercel.app)
+
+</div>
+
+---
+
+## About me
+
+I'm a Computer Science undergraduate interested in **full-stack engineering and applied AI/ML**. I like working on practical problems and contributing across a project's lifecycle—from understanding requirements and planning features to implementation, testing, documentation, and presentations.
+
+I have worked on personal builds and collaborative projects involving web applications, databases, authentication, document workflows, OCR, natural language processing, and machine learning.
+
+### What I enjoy working on
+
+- Building responsive, user-focused web applications.
+- Connecting frontend experiences with APIs, databases, and authentication.
+- Exploring practical AI/ML use cases, especially document intelligence and NLP.
+- Understanding system requirements, planning architecture, and improving workflows.
+- Testing features, investigating issues, documenting decisions, and communicating project outcomes.
+- Learning new tools by applying them to real project work.
+
+## Tech I've worked with
+
+**Languages:** JavaScript, TypeScript, Python, SQL
+
+**Frontend:** React, Angular, HTML, CSS, Vite, Tailwind CSS, Bootstrap
+
+**Backend:** Node.js, Express, FastAPI, Spring Boot
+
+**Databases & Auth:** MySQL, PostgreSQL, Supabase, JWT, Row-Level Security
+
+**AI / ML:** Scikit-learn, TF-IDF, Logistic Regression, Gemini API, Tesseract OCR, Transformers.js
+
+**Tools & Engineering:** Git, GitHub, Playwright, Pytest, Joblib, Matplotlib, Maven
+
+---
+
+## Featured projects
+
+### [Opesora — Student Finance Companion](https://github.com/meetanand007/opesora) · [Live app](https://opesora.vercel.app)
+
+A student-first personal finance workspace designed around the needs of college students in India. It brings expense tracking, budgeting, group expense splitting, and financial learning into one responsive application.
+
+- Expense creation, editing, deletion, transaction search, and monthly/category budgets.
+- CSV bank-statement import with local parsing, debit filtering, duplicate detection, and user confirmation.
+- Group expense splitting with balance calculations and recorded settlements.
+- Optional Supabase authentication and owner-scoped cloud storage, alongside browser-local demo mode.
+- Financial education assistant with curated India-focused guidance and a version-controlled RAG search function.
+
+**Technologies:** React, JavaScript, Vite, Supabase, Transformers.js
+
+### [PagePulse — Library Usage Analytics & Management](https://github.com/meetanand007/pagepulse)
+
+A full-stack campus library operations and analytics system. It supports separate administrator, librarian, and student workflows for managing the catalogue, circulation, members, visits, and reports.
+
+- Role-based workflows for administrators, librarians, and students.
+- Book catalogue and copy inventory management, issue/return/renewal workflows, and member management.
+- Transactional circulation rules and database constraints to prevent duplicate active loans and visits.
+- Borrowing limits, renewal policies, overdue checks, and historical record preservation.
+- Analytics dashboards and report/CSV export capabilities.
+
+**Technologies:** React, TypeScript, Node.js, Express, MySQL, Tailwind CSS, Recharts
+
+### [EventEase — Event Operations Portal](https://github.com/meetanand007/event-ops-portal)
+
+A full-stack event operations application for managing venues, events, speakers, sessions, and attendee registrations. Event coordinators can organize event schedules, assign speakers and venues, monitor attendance capacity, and manage records through a centralized dashboard.
+
+- Provides CRUD workflows for venues, events, speakers, sessions, and registrations.
+- Validates venue and speaker availability to prevent overlapping session schedules.
+- Ensures sessions remain within their parent event's date range.
+- Enforces event registration capacity and excludes cancelled registrations from active counts.
+- Includes dashboard summaries, searchable resources, and REST API endpoints with structured validation and error handling.
+- Uses a relational database schema with foreign keys, unique constraints, and guarded deletion rules to preserve linked records.
+
+**Technologies:** Angular 18, TypeScript, Bootstrap 5, Spring Boot 2.7, Spring Data JPA, MySQL 8 / MariaDB 11, Maven
+
+---
+
+## Collaborative projects
+
+These are projects I contributed to as part of a team. Their source code is not currently hosted in my GitHub repositories.
+
+### SecureStack — Secure Digital Document Management System
+
+A case-centric document management prototype for legal and investigation workflows, focused on controlled access, document integrity, version history, and AI-assisted document processing.
+
+**My contributions:**
+- Contributed to project architecture and planning.
+- Worked on database design and authentication.
+- Contributed to frontend/UI development.
+- Worked on AI document summarization and OCR integration.
+- Prepared technical documentation and project presentations.
+
+**Project technologies:** Python, FastAPI, Supabase, PostgreSQL, HTML, CSS, JavaScript, Gemini API, Tesseract OCR, Solidity, Web3.py
+
+### IMDb Movie Review Sentiment Analysis
+
+A text-classification project using the IMDb 50K movie review dataset to classify reviews as positive or negative. The workflow includes data analysis, text preprocessing, TF-IDF feature extraction, Logistic Regression training, and held-out model evaluation.
+
+**My contributions:**
+- Researched and analysed the dataset.
+- Contributed to model training and evaluation.
+- Worked on testing and performance reporting.
+- Helped prepare and present the project results.
+
+**Evaluation result:** 90.51% accuracy on the held-out test set, as recorded in the project's evaluation report.
+
+**Project technologies:** Python, Pandas, Scikit-learn, TF-IDF, Logistic Regression, Joblib, Matplotlib, Pytest
+
+---
+
+## Coursework & database practice
+
+### [Supplier Database — DBMS Lab Work](https://github.com/meetanand007/dbms-labwork-week7-8)
+
+A relational database exercise modelling suppliers, parts, and their catalogue relationships. It uses primary and foreign keys and SQL queries to explore joins, nested and correlated subqueries, aggregation, grouping, and filtering.
+
+**Technologies:** SQL, MySQL
+
+---
+
+## Current interests
+
+- Full-stack application development
+- Applied machine learning and natural language processing
+- AI-assisted document and information workflows
+- Database design, authentication, and application security
+
+---
+
+## A little about how I work
+
+I value hands-on learning, thoughtful planning, clear communication, and seeing a project through beyond the first working screen. I enjoy collaborating with others, taking responsibility for defined parts of a system, investigating problems, and turning feedback into improvements.
+
+**Thanks for visiting my profile!** I'm always interested in learning, building, and collaborating on meaningful software projects.
