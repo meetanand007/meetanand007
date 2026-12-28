@@ -81,7 +81,7 @@ A full-stack campus library operations and analytics system. It supports separat
 
 **Technologies:** React, TypeScript, Node.js, Express, MySQL, Tailwind CSS, Recharts
 
-### [EventEase — Campus Event Operations Portal](https://github.com/meetanand007/event-ops-portal)
+### [EventEase — Campus Event Operations Portal](https://github.com/meetanand007/EventEase)
 
 A full-stack campus event management portal with separate management and attendee workspaces. It supports event publishing, attendee discovery and registration, timetable management, and operational administration through an Angular frontend backed by Spring Boot and MySQL.
 
