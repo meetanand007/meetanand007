@@ -16,6 +16,8 @@ B.E. Computer Science · BMS College of Engineering · Class of 2029
 
 
 [![GitHub](https://img.shields.io/badge/GitHub-meetanand007-294936?style=flat&logo=github&logoColor=white)](https://github.com/meetanand007)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Meet%20Anand-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meetanand007)
+[![LeetCode](https://img.shields.io/badge/LeetCode-meetanand-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/meetanand/)
 [![Opesora](https://img.shields.io/badge/Live_Project-Opesora-557A46?style=flat&logo=vercel&logoColor=white)](https://opesora.vercel.app)
 
 </div>
@@ -79,19 +81,19 @@ A full-stack campus library operations and analytics system. It supports separat
 
 **Technologies:** React, TypeScript, Node.js, Express, MySQL, Tailwind CSS, Recharts
 
-### [EventEase — Event Operations Portal](https://github.com/meetanand007/event-ops-portal)
+### [EventEase — Campus Event Operations Portal](https://github.com/meetanand007/event-ops-portal)
 
-A full-stack event operations application for managing venues, events, speakers, sessions, and attendee registrations. Event coordinators can organize event schedules, assign speakers and venues, monitor attendance capacity, and manage records through a centralized dashboard.
+A full-stack campus event management portal with separate management and attendee workspaces. It supports event publishing, attendee discovery and registration, timetable management, and operational administration through an Angular frontend backed by Spring Boot and MySQL.
 
-- Provides CRUD workflows for venues, events, speakers, sessions, and registrations.
-- Validates venue and speaker availability to prevent overlapping session schedules.
-- Ensures sessions remain within their parent event's date range.
-- Enforces event registration capacity and excludes cancelled registrations from active counts.
-- Includes dashboard summaries, searchable resources, and REST API endpoints with structured validation and error handling.
-- Uses a relational database schema with foreign keys, unique constraints, and guarded deletion rules to preserve linked records.
+- Management workflows for events, venues, speakers, sessions, and registrations, with dashboard summaries and searchable records.
+- Attendee sign-in, published-event browsing, event timetable viewing, registration, booking history, cancellation, and rebooking.
+- Scheduling rules prevent venue and speaker clashes and keep sessions within their parent event dates.
+- Registration capacity enforcement excludes cancelled bookings from active counts.
+- Role-aware API access, attendee ownership checks, structured validation, and guarded deletion of linked records.
+- Includes schema and demo datasets, ER diagram, Postman collection, API test script, screenshots, setup guides, and Vercel deployment instructions.
+- Deployment preparation is documented; hosted database/auth configuration and production verification remain environment-dependent.
 
-**Technologies:** Angular 18, TypeScript, Bootstrap 5, Spring Boot 2.7, Spring Data JPA, MySQL 8 / MariaDB 11, Maven
-
+**Technologies:** Angular 18, TypeScript, Bootstrap 5, Spring Boot 2.7, Spring Data JPA, MySQL 8 / MariaDB 11, Maven, REST APIs
 ---
 
 ## Team projects 🤝
