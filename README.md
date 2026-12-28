@@ -1,4 +1,10 @@
- <div align="center">
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/meetanand007/meetanand007/main/profile-banner.svg" alt="Meet Anand — In my build era, botanical developer banner" width="100%" />
+
+</div>
+
+<div align="center">
 
 # Meet Anand 🌿
 
