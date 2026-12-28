@@ -20,6 +20,7 @@ B.E. Computer Science · BMS College of Engineering · Class of 2029
 [![LeetCode](https://img.shields.io/badge/LeetCode-meetanand-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/meetanand/)
 [![Opesora](https://img.shields.io/badge/Live_Project-Opesora-557A46?style=flat&logo=vercel&logoColor=white)](https://opesora.vercel.app)
 [![EventEase](https://img.shields.io/badge/Live_Project-EventEase-2563EB?style=flat&logo=render&logoColor=white)](https://eventease-o4eo.onrender.com)
+[![PagePulse](https://img.shields.io/badge/Live_Project-PagePulse-7C3AED?style=flat&logo=vercel&logoColor=white)](https://pagepulse-liard.vercel.app)
 
 </div>
 
@@ -70,7 +71,7 @@ A student-first personal finance workspace designed around the needs of college 
 
 **Technologies:** React, JavaScript, Vite, Supabase, Transformers.js
 
-### [PagePulse — Library Usage Analytics & Management](https://github.com/meetanand007/pagepulse)
+### [PagePulse — Library Usage Analytics & Management](https://github.com/meetanand007/pagepulse) · [Live app](https://pagepulse-liard.vercel.app)
 
 A full-stack campus library operations and analytics system. It supports separate administrator, librarian, and student workflows for managing the catalogue, circulation, members, visits, and reports.
 
