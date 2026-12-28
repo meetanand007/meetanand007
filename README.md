@@ -19,6 +19,7 @@ B.E. Computer Science · BMS College of Engineering · Class of 2029
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Meet%20Anand-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meetanand007)
 [![LeetCode](https://img.shields.io/badge/LeetCode-meetanand-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/meetanand/)
 [![Opesora](https://img.shields.io/badge/Live_Project-Opesora-557A46?style=flat&logo=vercel&logoColor=white)](https://opesora.vercel.app)
+[![EventEase](https://img.shields.io/badge/Live_Project-EventEase-2563EB?style=flat&logo=render&logoColor=white)](https://eventease-o4eo.onrender.com)
 
 </div>
 
@@ -81,17 +82,19 @@ A full-stack campus library operations and analytics system. It supports separat
 
 **Technologies:** React, TypeScript, Node.js, Express, MySQL, Tailwind CSS, Recharts
 
-### [EventEase — Campus Event Operations Portal](https://github.com/meetanand007/EventEase)
+### [EventEase — Campus Event Operations Portal](https://github.com/meetanand007/EventEase) · [Live website](https://eventease-o4eo.onrender.com)
 
-A full-stack campus event management portal with separate management and attendee workspaces. It supports event publishing, attendee discovery and registration, timetable management, and operational administration through an Angular frontend backed by Spring Boot and MySQL.
+A full-stack campus event management portal with separate management and attendee workspaces. It supports event publishing, attendee discovery and registration, timetable management, and operational administration through an Angular frontend backed by Spring Boot and a MySQL-compatible database. The Render deployment is live; full production sign-in and booking flows still need end-to-end verification.
 
 - Management workflows for events, venues, speakers, sessions, and registrations, with dashboard summaries and searchable records.
 - Attendee sign-in, published-event browsing, event timetable viewing, registration, booking history, cancellation, and rebooking.
 - Scheduling rules prevent venue and speaker clashes and keep sessions within their parent event dates.
 - Registration capacity enforcement excludes cancelled bookings from active counts.
 - Role-aware API access, attendee ownership checks, structured validation, and guarded deletion of linked records.
-- Includes schema and demo datasets, ER diagram, Postman collection, API test script, screenshots, setup guides, and Vercel deployment instructions.
-- Deployment preparation is documented; hosted database/auth configuration and production verification remain environment-dependent.
+- Includes schema and demo datasets, ER diagram, Postman collection, API regression scripts, setup guides, and deployment documentation.
+- Added registration-capacity safeguards, row-level event locking, and regression coverage for capacity-related edge cases.
+- GitHub Actions CI validates the Angular build, Spring Boot tests, and deployment Docker image; a scheduled live-smoke workflow checks public routes and basic API security responses.
+- Deployed on Render with a hosted TiDB-compatible database configuration; live authentication and attendee booking still require end-to-end verification.
 
 **Technologies:** Angular 18, TypeScript, Bootstrap 5, Spring Boot 2.7, Spring Data JPA, MySQL 8 / MariaDB 11, Maven, REST APIs
 ---
