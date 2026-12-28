@@ -14,7 +14,6 @@
 
 B.E. Computer Science · BMS College of Engineering · Class of 2029
 
-[🌱 Open my botanical GitHub banner in Canva](https://canva.link/wuach58y9jesb3i)
 
 [![GitHub](https://img.shields.io/badge/GitHub-meetanand007-294936?style=flat&logo=github&logoColor=white)](https://github.com/meetanand007)
 [![Opesora](https://img.shields.io/badge/Live_Project-Opesora-557A46?style=flat&logo=vercel&logoColor=white)](https://opesora.vercel.app)
