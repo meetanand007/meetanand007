@@ -1,21 +1,23 @@
  <div align="center">
 
-# Hi, I'm Meet Anand 👋
+# Meet Anand 🌿
 
-**Full-Stack Developer · AI/ML Enthusiast**
+### In my build era.
+
+**FULL-STACK DEVELOPER × AI/ML**
 
 B.E. Computer Science · BMS College of Engineering · Class of 2029
 
-I enjoy turning ideas into useful software—planning the solution, shaping the architecture, building interfaces and data workflows, experimenting with AI/ML, and testing and presenting what I build.
+[🌱 Open my botanical GitHub banner in Canva](https://canva.link/wuach58y9jesb3i)
 
-[![GitHub](https://img.shields.io/badge/GitHub-meetanand007-181717?style=flat&logo=github)](https://github.com/meetanand007)
-[![Opesora](https://img.shields.io/badge/Live_Project-Opesora-6b7280?style=flat&logo=vercel)](https://opesora.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-meetanand007-294936?style=flat&logo=github&logoColor=white)](https://github.com/meetanand007)
+[![Opesora](https://img.shields.io/badge/Live_Project-Opesora-557A46?style=flat&logo=vercel&logoColor=white)](https://opesora.vercel.app)
 
 </div>
 
 ---
 
-## About me
+## About me 🌱
 
 I'm a Computer Science undergraduate interested in **full-stack engineering and applied AI/ML**. I like working on practical problems and contributing across a project's lifecycle—from understanding requirements and planning features to implementation, testing, documentation, and presentations.
 
@@ -30,7 +32,7 @@ I have worked on personal builds and collaborative projects involving web applic
 - Testing features, investigating issues, documenting decisions, and communicating project outcomes.
 - Learning new tools by applying them to real project work.
 
-## Tech I've worked with
+## Tech I've worked with 🛠️
 
 **Languages:** JavaScript, TypeScript, Python, SQL
 
@@ -46,7 +48,7 @@ I have worked on personal builds and collaborative projects involving web applic
 
 ---
 
-## Featured projects
+## Things I've been building 🚀
 
 ### [Opesora — Student Finance Companion](https://github.com/meetanand007/opesora) · [Live app](https://opesora.vercel.app)
 
@@ -87,7 +89,7 @@ A full-stack event operations application for managing venues, events, speakers,
 
 ---
 
-## Collaborative projects
+## Team projects 🤝
 
 These are projects I contributed to as part of a team. Their source code is not currently hosted in my GitHub repositories.
 
@@ -120,7 +122,7 @@ A text-classification project using the IMDb 50K movie review dataset to classif
 
 ---
 
-## Coursework & database practice
+## Coursework & database practice 📚
 
 ### [Supplier Database — DBMS Lab Work](https://github.com/meetanand007/dbms-labwork-week7-8)
 
@@ -130,7 +132,7 @@ A relational database exercise modelling suppliers, parts, and their catalogue r
 
 ---
 
-## Current interests
+## Currently exploring 🌿
 
 - Full-stack application development
 - Applied machine learning and natural language processing
