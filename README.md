@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/meetanand007/meetanand007/main/profile-banner.svg" alt="Meet Anand — Build. Learn. Deliver. Cricket-inspired developer banner" width="100%" />
+<img src="https://raw.githubusercontent.com/meetanand007/meetanand007/main/240655.png" alt="Meet Anand — Full Stack Developer, cricket-inspired banner" width="100%" />
 
 # Meet Anand
 
